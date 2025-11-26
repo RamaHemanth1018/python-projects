@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="dd911877-bc7d-4f6c-b037-5ab14ca1b472" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="303W0pkzw5zgcUvbVR7dmU2w99p" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.all functions.executor": "Run",
+    "Python.caesar ciphar problem day 8 challenge.executor": "Run",
+    "Python.calculator.executor": "Run",
+    "Python.day 10 functions with outputs.executor": "Run",
+    "Python.day 11 blackjack capstone project.executor": "Debug",
+    "Python.day 12.executor": "Debug",
+    "Python.day 14 (figher or lower).executor": "Run",
+    "Python.day 3 treasure hunt excercise.executor": "Run",
+    "Python.day 4.executor": "Run",
+    "Python.day 5.executor": "Run",
+    "Python.day 6.executor": "Run",
+    "Python.day 8.executor": "Run",
+    "Python.day 9 blind auction challenge.executor": "Run",
+    "Python.day 9 dictionary.executor": "Run",
+    "Python.day1.executor": "Run",
+    "Python.day2.executor": "Run",
+    "Python.day3.executor": "Run",
+    "Python.hangman game.executor": "Run",
+    "Python.love calculator day 8 challenge.executor": "Run",
+    "Python.math operators - add, sub, mul, div.executor": "Run",
+    "Python.practise.executor": "Run",
+    "Python.pypassword generator.executor": "Run",
+    "Python.split bill.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "run.code.analysis.last.selected.profile": "pProject Default",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\ramah\PycharmProjects\100day coding challenge\beginner python files" />
+      <recent name="C:\Users\ramah\PycharmProjects\beginner python files" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-d9fa9deec7cb-d902c0275401-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-252.23892.515" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="dd911877-bc7d-4f6c-b037-5ab14ca1b472" name="Changes" comment="" />
+      <created>1752856516879</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1752856516879</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/../100day coding challenge/beginner python files/day 12.py</url>
+          <line>38</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/../100day coding challenge/beginner python files/day 12.py</url>
+          <line>20</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/../100day coding challenge/beginner python files/day 12.py</url>
+          <line>25</line>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/../100day coding challenge/beginner python files/day 12.py</url>
+          <line>56</line>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/../100day coding challenge/beginner python files/day 12.py</url>
+          <line>55</line>
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
